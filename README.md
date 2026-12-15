@@ -1,6 +1,6 @@
 # Ayush Rajak
 
-AI/ML Engineer at  (Mobius Bloom Ventures Private Limited). I build and deploy GenAI applications: agents, RAG systems, and production APIs.
+AI/ML Engineer at  Mobius Bloom Ventures Private Limited. I build and deploy GenAI applications: agents, RAG systems, and production APIs.
 
 ### Work
 
