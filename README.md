@@ -4,7 +4,7 @@ AI/ML Engineer at  Mobius Bloom Ventures Private Limited. I build and deploy Gen
 
 ### Work
 
-**AI/ML Engineer, Whalexy** · Jun 2026 – Present
+**AI/ML Engineer, Mobius Bloom Ventures Private Limited** · Jun 2026 – Present
 - Built and deployed a WhatsApp auto-reply agent on AWS EC2 that responds to customer messages automatically
 - Built LangGraph agent workflows and FastAPI services with multi-tenant RAG (namespace isolation in ChromaDB)
 - Benchmarked Hinglish intent classifiers (Groq LLM 80%, BART zero-shot 60%, MuRIL 42.5%) and chose the production model
